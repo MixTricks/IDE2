@@ -1,15 +1,21 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
-    public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
-
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
-    }
+//    Movie m = new Movie("Inception", "Sci-Fi", 2010, "Christopher Nolan", 2.8, "PG-13"); m.rateItem(4.8); m.toggleFavorite();
+//
+//    Song s = new Song("Imagine", "Pop", 1971, "John Lennon", 3.1, "Imagine");
+//s.rateItem(4.6);
+//
+//    Podcast p = new Podcast("Tech Talk", "Technology", 2024, "Sarah Nguyen", 42, 38.5);
+//p.rateItem(4.2);
+//
+//System.out.println("=== Digital Media Library ===");
+//m.displayDetails();
+//s.displayDetails();
+//p.displayDetails();
+//
+//System.out.println("Is long movie? " + m.isLongMovie());
+//s.playSample();
+//System.out.println("From album 'Imagine'? " + s.isFromAlbum("Imagine"));
+//p.promote();
+//System.out.println("Total podcast minutes: " + p.totalContentMinutes());
+//System.out.println("Movie age (years): " + m.yearsOld());
 }
