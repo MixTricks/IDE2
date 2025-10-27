@@ -51,7 +51,6 @@ public class Movie extends MediaItem {
         super.displayDetails();
         System.out.println("Director: " + director);
         System.out.println("Duration: " + duration);
-        System.out.println("Long Movie? " + isMovieLong());
         System.out.println("Rating Code: " + ratingCode);
     }
 }
