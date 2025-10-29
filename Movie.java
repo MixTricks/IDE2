@@ -13,11 +13,13 @@ public class Movie extends MediaItem {
 
     //checks to see if the movie is long or not
     public boolean isMovieLong() {
-        boolean isMovieLong = false;
+        boolean isLong;
+        isLong = false;
+
         if (duration > 2.5) {
-            isMovieLong = true;
+            isLong = true;
         }
-        return isMovieLong;
+        return isLong;
     }
 
     //getters and setters for movies
@@ -52,5 +54,6 @@ public class Movie extends MediaItem {
         System.out.println("Director: " + director);
         System.out.println("Duration: " + duration);
         System.out.println("Rating Code: " + ratingCode);
+        System.out.println("-----------------------\n");
     }
 }

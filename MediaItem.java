@@ -19,13 +19,20 @@ public class MediaItem {
     public void toggleFavorite() {
         if (favorite == false) {
             favorite = true;
+            return;
         } else {
             favorite = false;
+            return;
         }
+
     }
 
     //rating method
-    public void rateItem(double r){
+    public double rateItem(double r){
+        if (r >= 0 && r <= 5) {
+            return rating;
+        }
+        return rating;
     }
 
     //takes the current year minus the media item's
