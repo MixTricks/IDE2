@@ -19,16 +19,7 @@ public class Song extends MediaItem {
 
     //displays if it is from an album or not.
     public boolean isFromAlbum (String albumName) {
-        boolean FromAlbum;
-        FromAlbum = false;
-
-        if (Boolean.parseBoolean(albumName = album)) {
-            FromAlbum = true;
-            System.out.println("From album '" + album + "'? " + FromAlbum);
-        } else {
-            System.out.println("From album '" + album + "'? " + FromAlbum);
-        }
-        return FromAlbum;
+        return album != null && album.equalsIgnoreCase(albumName);
     }//ends isFromAlbum
 
     //getters and setters

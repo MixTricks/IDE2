@@ -29,9 +29,9 @@ public class MediaItem {
 
     //rating method
     public double rateItem(double r){
-        if (r >= 0 && r <= 5) {
-            return rating;
-        }
+        if (r < 0) r = 0;
+        if (r > 5) r =5;
+        rating = r;
         return rating;
     }
 
