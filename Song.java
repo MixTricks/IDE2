@@ -12,7 +12,6 @@ public class Song extends MediaItem {
     }
 
     //play a "sample" of the song.
-
     public void playSample() {
         System.out.println("Playing sample of \"" + title + "\" by " + artist + "...");
     }

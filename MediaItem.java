@@ -25,7 +25,7 @@ public class MediaItem {
             return;
         }
 
-    }
+    }//ends the toggleFavorite
 
     //rating method
     public double rateItem(double r){
@@ -33,7 +33,7 @@ public class MediaItem {
         if (r > 5) r =5;
         rating = r;
         return rating;
-    }
+    }//got it from your email
 
     //takes the current year minus the media item's
     public int yearsOld() {
@@ -41,7 +41,7 @@ public class MediaItem {
 
         yearsOld = 2025 - year;
         return yearsOld;
-    }
+    }//ends the yearsOld
 
     //all the setters and getters lie here.
     public String getTitle() {

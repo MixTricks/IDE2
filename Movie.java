@@ -20,7 +20,7 @@ public class Movie extends MediaItem {
             isLong = true;
         }
         return isLong;
-    }
+    }//ends the isMovieLong
 
     //getters and setters for movies
     public String getDirector() {
